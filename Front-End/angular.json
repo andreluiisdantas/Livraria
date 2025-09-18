@@ -48,9 +48,12 @@
               "outputHashing": "all"
             },
             "development": {
-              "optimization": false,
-              "extractLicenses": false,
-              "sourceMap": true
+              "fileReplacements": [
+                {
+                  "replace": "src/app/enviroments/enviroment.ts",
+                  "with": "src/app/enviroment.ts"
+                }
+              ]
             }
           },
           "defaultConfiguration": "production"
